@@ -55,7 +55,7 @@ cwl %cr
 ### Output
 `A`
 
-## `cwl` (Console Write Line)
+## `%crl` (Console Read Line)
 Replaces the statement through a whole line read from the console
 
 ### Example
